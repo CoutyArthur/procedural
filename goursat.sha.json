@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "passes": {
+    "Image": {
+      "inputs": {
+        "iChannel0": {
+          "type": "texture",
+          "path": "texture_sample.png"
+        },
+        "iChannel1": {
+          "type": "texture",
+          "path": "texture_granite.png"
+        }
+      }
+    }
+  }
+}
